@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: WayNeedle
+## Notes: A small arrow to your map pin. Type /way 50 50 or Ctrl+click the map.
+## Notes-esES: Una flecha pequeña hacia tu punto del mapa. Escribe /way 50 50 o haz Ctrl+clic en el mapa.
+## Notes-esMX: Una flecha pequeña hacia tu punto del mapa. Escribe /way 50 50 o haz Ctrl+clic en el mapa.
+## Notes-ptBR: Uma seta pequena até o seu ponto no mapa. Digite /way 50 50 ou Ctrl+clique no mapa.
+## Author: GG Forge
+## Version: 0.1.0
+## IconTexture: Interface\AddOns\WayNeedle\Media\Icon
+## X-Website: https://gg-forge.com
+## X-License: MIT
+## SavedVariables: WayNeedleDB
+## AllowLoadGameType: camelot
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales.lua
+Brand.lua
+Base.lua
+Parse.lua
+Core.lua
